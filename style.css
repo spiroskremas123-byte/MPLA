@@ -1,0 +1,33 @@
+:root { --bg:#f4f5f7; --card:#fff; --text:#1b1f24; --muted:#667085; --line:#d9dde3; --accent:#2457d6; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#101216; --card:#191c22; --text:#e8eaed; --muted:#98a2b3; --line:#30353e; --accent:#7aa2ff; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin:0; padding:16px; background:var(--bg); color:var(--text); font:15px/1.5 system-ui, sans-serif; }
+main, .login { max-width:960px; margin:0 auto; }
+.login { max-width:360px; margin-top:12vh; display:grid; gap:12px; }
+header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+header h1 { margin:0 auto 0 0; font-size:20px; }
+label { display:grid; gap:4px; font-weight:600; font-size:13px; }
+input, textarea, select { font:inherit; font-weight:400; width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--text); }
+textarea { resize:vertical; }
+textarea[readonly] { background:var(--bg); }
+.code { font:13px/1.5 ui-monospace, Menlo, Consolas, monospace; tab-size:2; white-space:pre; }
+button { font:inherit; padding:8px 14px; border:0; border-radius:6px; background:var(--accent); color:var(--bg); cursor:pointer; }
+button.secondary { background:var(--line); color:var(--text); }
+button.link { background:none; color:var(--accent); }
+button.danger { background:#c62828; color:#fff; justify-self:start; }
+.project { background:var(--card); border:1px solid var(--line); border-left:5px solid var(--state); border-radius:8px; margin:12px 0; }
+summary { cursor:pointer; padding:14px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.dot { width:11px; height:11px; border-radius:50%; background:var(--state); }
+.badge { border:1px solid var(--state); border-radius:99px; padding:0 10px; font-size:12px; }
+.updated { margin-left:auto; color:var(--muted); }
+.body { display:grid; gap:14px; padding:0 14px 14px; }
+.row { display:grid; grid-template-columns:1fr 180px; gap:12px; }
+@media (max-width:560px) { .row { grid-template-columns:1fr; } }
+fieldset { border:1px solid var(--line); border-radius:6px; }
+.clients { display:flex; flex-wrap:wrap; gap:14px; }
+.clients label { display:flex; gap:6px; align-items:center; font-weight:400; }
+.clients input { width:auto; }
+#appMsg, #loginMsg { color:#d33; margin:8px 0; }
